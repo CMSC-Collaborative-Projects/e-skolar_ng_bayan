@@ -1,5 +1,7 @@
 # About `e-skolar ng Bayan`
 
+<img alt="Screenshot 2026-12-21 154801" src="https://github.com/user-attachments/assets/ef25fbb4-ec4b-4fc2-8620-8e4a1f99e8b0" />
+
 # Creators
 - Keith Ashly M. Domingo
 - Eryl Aspera
@@ -11,7 +13,7 @@
 
 # Description
 
-`E-skolar ng Bayan` is a text-based survival simulator built with Python and Tkinter, set in the life of a UP Visayas student. Navigate through 50 days of university life, making choices that affect your Health, Mood, Money, Studies, and Social Life. Every decision matters — balance your stats wisely or face the consequences of dormitory life, academic pressure, and the chaos of being an Iskolar ng Bayan.
+`e-skolar ng Bayan` is a text-based survival simulator built with Python and Tkinter, set in the life of a UP Visayas student. Navigate through 50 days of university life, making choices that affect your Health, Mood, Money, Studies, and Social Life. Every decision matters — balance your stats wisely or face the consequences of dormitory life, academic pressure, and the chaos of being an Iskolar ng Bayan.
 ```
 This program was made as the CMSC 11 Introduction to Computer Science Final Project.
 ```
@@ -19,7 +21,7 @@ This program was made as the CMSC 11 Introduction to Computer Science Final Proj
 
 # Features
 
-**`E-skolar ng Bayan`** offers a rich variety of events and mechanics that simulate student life:
+**`e-skolar ng Bayan`** offers a rich variety of events and mechanics that simulate student life:
 
 **Stats**
 - Five stats define your student life: `Health`, `Mood`, `Money`, `Studies`, and `Social Life`, each ranging from 1 to 10. Every choice you make will affect one or more of these stats, so manage them wisely.
