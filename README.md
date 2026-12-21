@@ -1,4 +1,4 @@
-# E-skolar ng Bayan
+# About `e-skolar ng Bayan`
 
 # Creators
 - Keith Ashly M. Domingo
